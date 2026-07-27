@@ -158,4 +158,4 @@ MIT — free to use for educational purposes.
 
 ---
 
-*Built as a Final Year Engineering Project — B.E. Computer Engineering*
+*Built as a Final Year Engineering Project — B.E. Information Technology*
